@@ -1,0 +1,3 @@
+* [General orientation](https://github.com/BrockCSC/acm-icpc/wiki/General-Orientation) page if it's your first time competing.
+* [Fundamental concepts](https://github.com/BrockCSC/acm-icpc/wiki/Fundamental-Concepts) page for tips if you're a beginner or as a reminder for the more experienced but forgetful folks.
+* [Online resources](https://github.com/BrockCSC/acm-icpc/wiki/Online-Resources) page for a collection of links to ICPC-related content.
